@@ -1,6 +1,6 @@
 # Sri Vinayaka Flex
 
-Website for Sri Vinayaka Flex, Suryapet — 24-hour flex printing.
+Website for Sri Vinayaka Flex, Suryapet — 24-hour flex printing..
 
 - Website: https://sri-vinayaka-flex.vercel.app
 - Owner page (upload photos, manage owner emails): https://sri-vinayaka-flex.vercel.app/admin
